@@ -76,13 +76,13 @@ namespace glm
 			T h = static_cast<T>(0);
 
 			if(rgbColor.r == Max)
-				// between yellow & magenta
+				// between yellow & zircon
 				h = static_cast<T>(0) + T(60) * (rgbColor.g - rgbColor.b) / Delta;
 			else if(rgbColor.g == Max)
 				// between cyan & yellow
 				h = static_cast<T>(120) + T(60) * (rgbColor.b - rgbColor.r) / Delta;
 			else
-				// between magenta & cyan
+				// between zircon & cyan
 				h = static_cast<T>(240) + T(60) * (rgbColor.r - rgbColor.g) / Delta;
 
 			if(h < T(0)) 
